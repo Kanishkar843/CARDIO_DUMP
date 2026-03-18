@@ -1,0 +1,39 @@
+﻿# Core
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+
+# ECG signal & preprocessing
+wfdb
+biosppy
+neurokit2
+
+# Machine Learning / AI
+tensorflow
+keras
+xgboost
+joblib
+
+# Web Dashboard & API
+flask
+flask-cors
+flask-socketio
+requests
+
+# Visualization / GUI
+PyQt5
+plotly
+dash
+streamlit
+
+# Email / Alerts
+
+email-validator
+
+# Utilities
+tqdm
+opencv-python
+pillow
